@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>anty9915</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <span class="logo">anty9915</span>
+    <button class="menu-btn" id="menuBtn">menu</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">소개</a></li>
+      <li><a href="#skills">기술</a></li>
+      <li><a href="#projects">프로젝트</a></li>
+      <li><a href="#contact">연락처</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <section class="hero">
+    <h1>안녕하세요, 안태규입니다.</h1>
+    <p>HTML / CSS 위주로 공부하고 있고, JS는 하나씩 배워가는 중입니다.</p>
+    <a href="#projects" class="btn">프로젝트 보러가기</a>
+  </section>
+
+  <section id="about">
+    <h2>소개</h2>
+    <p>
+      웹 개발을 독학 + 학원 수업으로 배우고 있는 중입니다.
+      아직 배우는 중이라 완벽하진 않지만, 만들면서 하나씩 익히는 편이에요.
+      지금은 HTML/CSS는 어느 정도 편하게 다루고, JS는 기본 문법 위주로 연습하고 있습니다.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>할 수 있는 것</h2>
+    <ul class="skill-list">
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript (기초)</li>
+      <li>Git / GitHub</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>프로젝트</h2>
+    <div class="project-grid">
+
+      <article class="project-card">
+        <h3>team-projact01</h3>
+        <p>학원 팀 프로젝트로 만든 첫 사이트예요. 레이아웃 작업을 HTML/CSS로 맡아서 진행했습니다.</p>
+        <a href="https://github.com/anty9915-sudo/team-projact01" target="_blank" rel="noopener">GitHub 보기</a>
+      </article>
+
+      <article class="project-card">
+        <h3>team-projact02</h3>
+        <p>두 번째 팀 프로젝트입니다. JS를 조금 더 써서 간단한 기능들을 넣어봤어요.</p>
+        <a href="https://github.com/anty9915-sudo/team-projact02" target="_blank" rel="noopener">GitHub 보기</a>
+      </article>
+
+      <article class="project-card">
+        <h3>vibe-class-part01</h3>
+        <p>학원에서 바이브코딩 수업 들으면서 만든 실습 자료 모음입니다.</p>
+        <a href="https://github.com/anty9915-sudo/vibe-class-part01" target="_blank" rel="noopener">GitHub 보기</a>
+      </article>
+
+      <article class="project-card">
+        <h3>lostsaga</h3>
+        <p>좋아하는 게임 로스트사가의 스킬 쿨타임을 계산해주는 사이트예요.</p>
+        <a href="https://github.com/anty9915-sudo/lostsaga" target="_blank" rel="noopener">GitHub 보기</a>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>연락처</h2>
+    <p class="contact-line">
+      이메일: <span id="emailText">anty9915@gmail.com</span>
+      <button id="copyBtn" type="button">복사</button>
+    </p>
+    <p class="contact-line">
+      <a href="https://github.com/anty9915-sudo" target="_blank" rel="noopener">github.com/anty9915-sudo</a>
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  <p>&copy; <span id="year"></span>안태규</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
